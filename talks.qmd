@@ -9,7 +9,7 @@ title: "Talks & posters"
 :::
 
 ::: {.dated}
-- [Jan 2027]{.when} **NewAthena Science Working Group 2 Meeting**, ESA/ESTEC, Noordwijk [Upcoming]{.tag} [Abstract submitted]{.sub}
+- [Jan 2027]{.when} **NewAthena Science Working Group 2 Meeting**, ESA/ESTEC, Noordwijk [Upcoming]{.tag} [Upcoming]{.sub}
 - [Sep 2026]{.when} **New Results in X-ray Astronomy & NewAthena**, University of Leicester
 - [Jul 2026]{.when} **National Astronomy Meeting (NAM 2026)**, University of Birmingham
 - [Jun 2026]{.when} **Bath Bristol Exeter Cardiff Student Seminar (BBECSS)**, University of Bristol
@@ -31,6 +31,7 @@ title: "Talks & posters"
 ## Meetings attended
 
 ::: {.dated}
+- [Dec 2026]{.when} AGN UK Community Meeting, Durham University
 - [Apr 2026]{.when} RAS Specialist Discussion Meeting: *Feeling Strong Gravity*, Bristol
 - [Mar 2026]{.when} ISSI-Beijing International Team meeting, Beijing
 - [Dec 2025]{.when} First AGN UK Community Meeting, University of Hertfordshire
